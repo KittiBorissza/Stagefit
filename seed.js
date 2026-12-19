@@ -1,0 +1,123 @@
+const STARTER_EVENTS = [
+  {
+    "id": "VERT-WINE-04",
+    "name": "International Wine Tourism Conference (IWINETC)",
+    "vertical": "Wine & wine tourism",
+    "country": "Spain",
+    "cfpUrl": "https://www.iwinetc.com/alicante-2027-conference-programme/",
+    "url": "https://www.iwinetc.com/alicante-2027-conference-programme/",
+    "status": "Open",
+    "criteria": "Practical case studies and usable insights in wine and culinary tourism. Submission: title, abstract, content summary and speaker bio.",
+    "programme": "2026 programme announced for wine tourism practitioners (partial archive only).",
+    "programmeSource": "https://www.iwinetc.com/news/iwinetc-2026-reveals-inspiring-wine-tourism-conference-programme/",
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": "VERT-WINE-01",
+    "name": "WIN Expo North Coast",
+    "vertical": "Wine & wine tourism",
+    "country": "USA",
+    "cfpUrl": "https://wineindustryexpo.com/topic-submissions/",
+    "url": "https://wineindustryexpo.com/topic-submissions/",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-HOSPITALITY-01",
+    "name": "The Hospitality Show",
+    "vertical": "Gastronomy, hospitality & travel",
+    "country": "USA",
+    "cfpUrl": "https://www.thehospitalityshow.com/hospitalityshowcom/call-speakers",
+    "url": "https://www.thehospitalityshow.com/hospitalityshowcom/call-speakers",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-HOSPITALITY-08",
+    "name": "CHART Hospitality Training Conference",
+    "vertical": "Gastronomy, hospitality & travel",
+    "country": "USA",
+    "cfpUrl": "https://chart.org/speaking-at-chart-conferences/",
+    "url": "https://chart.org/speaking-at-chart-conferences/",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-HR-04",
+    "name": "DevLearn Conference & Expo",
+    "vertical": "Coaching, HR & L&D",
+    "country": "USA",
+    "cfpUrl": "https://www.learningguild.com/call-for-speakers",
+    "url": "https://www.learningguild.com/call-for-speakers",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-HR-05",
+    "name": "MRA HR Conference",
+    "vertical": "Coaching, HR & L&D",
+    "country": "USA",
+    "cfpUrl": "https://www.mranet.org/hr-conference-call-speakers",
+    "url": "https://www.mranet.org/hr-conference-call-speakers",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-MARKETING-01",
+    "name": "Content Marketing World",
+    "vertical": "Marketing & PR",
+    "country": "USA",
+    "cfpUrl": "https://www.contentmarketingworld.com/speaker-submissions/",
+    "url": "https://www.contentmarketingworld.com/speaker-submissions/",
+    "status": "Unknown",
+    "criteria": "Originality, relevant practical takeaways and real-world perspective (2026 guidance; verify current edition).",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-MARKETING-02",
+    "name": "brightonSEO",
+    "vertical": "Marketing & PR",
+    "country": "UK",
+    "cfpUrl": "https://brightonseo.com/speaker-pitch",
+    "url": "https://brightonseo.com/speaker-pitch",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-EVENTS-02",
+    "name": "International Confex",
+    "vertical": "Event management",
+    "country": "UK",
+    "cfpUrl": "https://www.international-confex.com/2027-conference-themes-mtuq",
+    "url": "https://www.international-confex.com/2027-conference-themes-mtuq",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  },
+  {
+    "id": "VERT-EVENTS-04",
+    "name": "IAEE Expo! Expo!",
+    "vertical": "Event management",
+    "country": "USA",
+    "cfpUrl": "https://www.myexpoexpo.com/call-for-presentations/",
+    "url": "https://www.myexpoexpo.com/call-for-presentations/",
+    "status": "Unknown",
+    "criteria": "",
+    "programme": "",
+    "programmeSource": ""
+  }
+];

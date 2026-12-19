@@ -1,0 +1,30 @@
+const { chromium }=require('playwright');
+const assert=require('node:assert/strict');
+const path=require('node:path');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROMIUM||'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
+ const page=await browser.newPage({viewport:{width:1250,height:950},acceptDownloads:true});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
+ const local='file://'+path.join(__dirname,'index.html');
+ await page.goto(local);await page.screenshot({path:'/tmp/stagefit-home.png'});
+ await page.click('#startDiscover');await page.selectOption('#industry','Wine & wine tourism');await page.fill('#query','tourism');assert.equal(await page.locator('.eventrow').count(),1);
+ await page.locator('.eventrow').click();await page.click('#useEvent');await page.fill('#title','An accessible tasting room for younger visitors');await page.fill('#abstract','Ideas for younger visitors at a small winery.');await page.fill('#aud','Small wineries');await page.selectOption('#format','Talk');await page.fill('#duration','25');await page.click('#reviewNow');
+ assert.match(await page.locator('#screen').innerText(),/Priority improvements/);
+ assert.equal(await page.locator('[data-rating=evidence]').count(),1);
+ await page.selectOption('[data-rating=evidence]','1');await page.fill('[data-note=evidence]','Fictional test rating only.');
+ await page.click('#startInterview');assert.match(await page.locator('.question').innerText(),/winery|wine|destination/i);
+ await page.screenshot({path:'/tmp/stagefit-interview.png'});
+ const notes=['I designed a new tasting sequence for a fictional small winery.','Our fictional reservation log compared two weekends; no measured effect claimed.','We replaced a generic tasting with a guided three-part activity.','The approach is not tested during peak season.','Attendees can sketch a tasting sequence using a worksheet.'];
+ for(let i=0;i<5;i++){await page.selectOption('#answerStatus','own');await page.fill('#answerNote',notes[i]);await page.click('#nextQ')}
+ await page.click('#applyNotes');assert.match(await page.inputValue('#evidence'),/fictional small winery/);
+ await page.fill('#abstract','A fictional practitioner case: design a three-part tasting sequence, compare visitor feedback and discuss seasonal limits. Attendees leave with a worksheet.');
+ assert.equal(await page.locator('#copyPrompt').isDisabled(),true);
+ await page.click('#compareNow');assert.match(await page.locator('#deltas').innerText(),/1 → Unknown/);
+ await page.locator('summary').filter({hasText:'Record independent revised ratings'}).click();await page.selectOption('[data-rating=evidence]','2');await page.fill('[data-note=evidence]','Fictional score for UI test only.');
+ assert.match(await page.locator('#deltas').innerText(),/1 → 2 \(\+1\)/);
+ const dl=page.waitForEvent('download');await page.click('#exportJSON');const download=await dl;assert.equal(download.suggestedFilename(),'stagefit-pilot.json');let record=JSON.parse(require('fs').readFileSync(await download.path(),'utf8'));assert.equal(record.before.abstract,'Ideas for younger visitors at a small winery.');assert.equal(Object.keys(record.answers).length,5);
+ await page.screenshot({path:'/tmp/stagefit-compare.png'});await page.reload();assert.match(await page.locator('#screen').innerText(),/See what changed/);
+ await page.setViewportSize({width:390,height:844});await page.click('#homeLink');await page.screenshot({path:'/tmp/stagefit-mobile.png'});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+ await page.click('#reset');await page.click('#startDraft');await page.click('#reviewNow');assert.match(await page.locator('#draftError').innerText(),/Add a title/);await page.click('#homeLink');await page.click('#demo');assert.match(await page.locator('#screen').innerText(),/Fictional practice proposal/);
+ assert.deepEqual(errors,[]);await browser.close();console.log('PASS: discover, target selection, draft, review, five adaptive questions, refinement, before/after, independent rating delta, JSON download, reload, mobile, direct route and demo.');
+})().catch(e=>{console.error(e);process.exit(1)});
