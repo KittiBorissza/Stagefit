@@ -67,3 +67,10 @@ The browser model and WebLLM adapters are reused from the CFP Coach prototype. M
 The mock journey uses fictional inputs and illustrative manual ratings, not empirical proposal-quality improvement. Real speaker tests and blind independent ratings are still needed.
 
 MIT license applies to original Stagefit code and docs, not third-party event content, downloaded libraries, or model weights.
+
+
+## Mini case study
+
+- **Starting point:** Conference applicants need more than a generic AI rewrite: they need to understand event fit, constraints and gaps in their own evidence.
+- **What I built:** A speaker-facing MVP with event discovery, draft review, guided interview and comparison, built on CFP Coach.
+- **Design rationale:** The local-first, manual-capable journey keeps speaker evidence and organiser rules in control. Acceptance and real-world improvement are not yet validated.
