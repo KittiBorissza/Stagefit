@@ -1,5 +1,16 @@
 # Stagefit
 
+**[Try the live MVP ↗](https://kittiborissza.github.io/Stagefit/) · [CFP Coach engine](https://github.com/KittiBorissza/cfp-coach) · MIT**
+
+Good speakers don't necessarily write good proposals. My background in hosting and community programmes shaped this product: it asks better questions before suggesting better wording.
+
+| Discover | Draft | Review | Interview | Refine | Compare |
+| --- | --- | --- | --- | --- | --- |
+| Find an event | Write a proposal | Check the rules | Surface evidence | Improve the draft | Export the result |
+
+Built by **[Kitti Borissza](https://kitti.borissza.com)** · AI-assisted product · Local-first
+
+
 **Turn your expertise into speaking opportunities.**
 
 A free, account-free, local-first speaker coach built on the CFP Coach engine.
