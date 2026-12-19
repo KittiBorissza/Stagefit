@@ -2,7 +2,7 @@
 
 **[Try the live MVP ↗](https://kittiborissza.github.io/Stagefit/) · [CFP Coach engine](https://github.com/KittiBorissza/cfp-coach) · MIT**
 
-Good speakers don't necessarily write good proposals. My background in hosting and community programmes shaped this product: it asks better questions before suggesting better wording.
+I built Stagefit for speakers who have a story to tell and a call for proposals to answer. Start with a real example from your work. The coach helps you find a conference, turn the example into a talk and check whether your abstract promises something the audience can use.
 
 | Discover | Draft | Review | Interview | Refine | Compare |
 | --- | --- | --- | --- | --- | --- |
@@ -11,9 +11,11 @@ Good speakers don't necessarily write good proposals. My background in hosting a
 Built by **[Kitti Borissza](https://kitti.borissza.com)** · AI-assisted product · Local-first
 
 
-**Turn your expertise into speaking opportunities.**
+## First review in five minutes
 
-A free, account-free, local-first speaker coach built on the CFP Coach engine.
+1. Choose **Try a sample journey** to explore the workflow with fictional material.
+2. Open the interview and add a concrete example to support one claim.
+3. Compare the revised proposal with the first draft. Keep the edits that reflect your experience.
 
 ## Try it
 
@@ -23,7 +25,7 @@ Start with **Find my stage**, **Review my proposal**, or **Try a sample journey*
 
 ## Journey
 
-1. **Discover** — filter the starter directory or import a local JSON array of events. Matching is keyword relevance, not semantic or acceptance prediction.
+1. **Discover** — filter the starter directory or import a local JSON array of events. Matching uses keyword relevance. The score cannot predict acceptance.
 2. **Draft** — provide a title, abstract, audience and target event; record official CFP constraints and policy.
 3. **Review** — deterministic priority checklist and sourced preflight; optional independent human rubric ratings.
 4. **Interview** — the original CFP Coach industry context engine selects five questions for recognized industries (four in the standard fallback), orders by confirmed weak dimension where known, and gives status-dependent follow-ups.
